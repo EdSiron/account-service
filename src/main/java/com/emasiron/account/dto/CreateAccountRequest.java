@@ -17,11 +17,11 @@ public class CreateAccountRequest {
     @Size(max = 50, message = "Email must not exceed 50 characters")
     private String customerEmail;
 
-    @NotBlank(message = "Address1 is required field")
-    @Size(max = 100, message = "Address1 must not exceed 100 characters")
+    @NotBlank(message = "Address 1 is required field")
+    @Size(max = 100, message = "Address 1 must not exceed 100 characters")
     private String address1;
 
-    @Size(max = 100, message = "Address2 must not exceed 100 characters")
+    @Size(max = 100, message = "Address 2 must not exceed 100 characters")
     private String address2;
 
     @NotBlank(message = "Account type is required field")

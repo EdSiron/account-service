@@ -22,6 +22,6 @@ public class AccountResponse {
     }
 
     public BigDecimal getAvailableBalance() {
-        return availableBalance;
+        return availableBalance.stripTrailingZeros();
     }
 }

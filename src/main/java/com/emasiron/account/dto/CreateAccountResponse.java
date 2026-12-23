@@ -1,5 +1,8 @@
 package com.emasiron.account.dto;
 
+import com.fasterxml.jackson.annotation.JsonPropertyOrder;
+
+@JsonPropertyOrder({"customerNumber", "transactionStatusCode", "transactionStatusDescription"})
 public class CreateAccountResponse extends TransactionResponse {
     private final Long customerNumber;
 

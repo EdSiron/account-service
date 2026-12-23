@@ -1,7 +1,13 @@
 package com.emasiron.account.dto;
 
+import com.fasterxml.jackson.annotation.JsonPropertyOrder;
 import java.util.List;
 
+@JsonPropertyOrder({
+        "customerNumber", "customerName", "customerMobile", "customerEmail",
+        "address1", "address2", "savings",
+        "transactionStatusCode", "transactionStatusDescription"
+})
 public class CustomerResponse extends TransactionResponse {
     private final String customerNumber;
     private final String customerName;

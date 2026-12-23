@@ -11,7 +11,7 @@ public class Customer {
     @Id
     @GeneratedValue(strategy = GenerationType.SEQUENCE, generator = "customer_seq")
     @SequenceGenerator(name = "customer_seq", sequenceName = "customer_seq",
-            initialValue = 10000000, allocationSize = 1)
+            initialValue = 12345678, allocationSize = 1)
     private Long customerNumber;
 
     @Column(nullable = false, length = 50)
